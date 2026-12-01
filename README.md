@@ -1,11 +1,16 @@
+## Info:
+Name: LEE ZI LING
+
+Matric Number:  303885
+
 ## STIWK3014 Real-Time Programming Individual Assignment
 A Java-based University Course Registration System demonstrating Concurrent Collections (List, Set, Map, Queue) and Parallel Streams for efficient management and analysis of student registration records.
 
-### Project Description
+## Project Description
 
 This project implements a University Course Registration System using Java Concurrent Collections and Parallel Streams. The application demonstrates how concurrent data structures can manage student registration records and process registration requests efficiently.
 
-### Technologies Used
+## Technologies Used
 
 - Java
 - IntelliJ IDEA
@@ -15,7 +20,7 @@ This project implements a University Course Registration System using Java Concu
 - Concurrent Set
 - Parallel Streams
 
-### Tasks Implemented
+## Tasks Implemented
 
 | Task | Implementation |
 |---|---|
@@ -25,7 +30,7 @@ This project implements a University Course Registration System using Java Concu
 | Task 4 | Concurrent Queue |
 | Task 5 | Parallel Stream Analysis |
 
-### How to Run
+## How to Run
 
 1. Clone this repository.
 2. Open the project in IntelliJ IDEA.
@@ -33,8 +38,3 @@ This project implements a University Course Registration System using Java Concu
 4. Run the CourseRegistrationSystem.java.
 5. View the results in the console.
 
-## Author
-
-Student Name: LEE ZI LING
-
-Matric Number: 303885
