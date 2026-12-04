@@ -1,6 +1,5 @@
 ## Student Info
-Name: LEE ZI LING
-
+Name: LEE ZI LING <br>
 Matric Number:  303885
 
 # University Course Registration System Using Concurrent Collections and Parallel Streams
@@ -82,30 +81,6 @@ git clone https://github.com/ZiLing03/STIWK3014-Individual-Assignment.git
 The program execution results will appear in the IntelliJ IDEA Run console.
 
 The output is organised into five sections corresponding to the five assignment tasks.
-
-## Expected Program Output
-
-When the program runs successfully, it demonstrates:
-
-- Displaying 50 student course registration records using a Concurrent List.
-- Managing unique course codes using a Concurrent Set.
-- Storing, retrieving, updating, and removing student registration records using a Concurrent Map.
-- Processing registration requests in FIFO order using a Concurrent Queue.
-- Analysing course registration statistics using Parallel Streams.
-- Displaying thread names to demonstrate parallel processing.
-
-**Note:** The order of elements displayed by a concurrent Set and the execution order of parallel stream operations may vary between program executions.
-
-## Learning Outcomes
-
-Through this assignment, the following concepts are demonstrated:
-
-1. Understanding the purpose and usage of Java Concurrent Collections.
-2. Applying thread-safe data structures to manage student registration information.
-3. Differentiating between List, Set, Map, and Queue data structures.
-4. Understanding FIFO processing using a concurrent queue.
-5. Applying Parallel Streams to perform data analysis.
-6. Observing how parallel processing involves multiple threads.
 
 ## Repository
 
